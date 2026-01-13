@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>لسلووومتي ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Reem+Kufi:wght@500&display=swap');
+
+:root {
+    --pink: #ff0055;
+    --bg: #030303;
+    --glass: rgba(255,255,255,0.05);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    background: var(--bg);
+    color: #fff;
+    font-family: 'Cairo', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* glow */
+.bg-glow {
+    position: fixed;
+    width: 300px;
+    height: 300px;
+    background: var(--pink);
+    filter: blur(150px);
+    opacity: 0.2;
+    animation: pulse 5s infinite alternate;
+    z-index: 0;
+}
+
+@keyframes pulse {
+    from {transform: scale(1);}
+    to {transform: scale(1.5);}
+}
+
+/* login */
+#login-page {
+    position: fixed;
+    inset: 0;
+    background: var(--bg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+.login-card {
+    background: var(--glass);
+    backdrop-filter: blur(20px);
+    padding: 25px;
+    border-radius: 30px;
+    width: 90%;
+    max-width: 320px;
+    text-align: center;
+    box-shadow: 0 10px 40px rgba(0,0,0,.8);
+}
+
+.login-card h2 {
+    margin-bottom: 5px;
+}
+
+.login-card p {
+    color: #aaa;
+    margin-bottom: 20px;
+}
+
+.login-card input {
+    width: 90%;
+    padding: 14px;
+    border-radius: 12px;
+    border: 1px solid #333;
+    background: rgba(255,255,255,0.05);
+    color: #fff;
+    text-align: center;
+    font-size: 1.05rem;
+    margin-bottom: 15px;
+}
+
+.login-card button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 12px;
+    border: none;
+    background: var(--pink);
+    color: #fff;
+    font-size: 1.05rem;
+    cursor: pointer;
+}
+
+/* main */
+#main-content {
+    display: none;
+    position: relative;
+    z-index: 5;
+    background: var(--glass);
+    backdrop-filter: blur(30px);
+    border-radius: 35px;
+    padding: 25px 15px;
+    width: 90%;
+    max-width: 420px;
+    text-align: center;
+    box-shadow: 0 0 30px rgba(255,0,85,.15);
+}
+
+.intro {
+    font-family: 'Reem Kufi', sans-serif;
+    color: #ccc;
+    margin-bottom: 15px;
+}
+
+.timer-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.time-unit {
+    background: rgba(255,255,255,0.04);
+    border-radius: 20px;
+    padding: 12px 5px;
+}
+
+.time-unit span {
+    display: block;
+    font-size: 1.6rem;
+    font-weight: bold;
+    color: var(--pink);
+}
+
+.time-unit label {
+    font-size: 0.75rem;
+    color: #888;
+}
+
+.love-title {
+    font-size: 1.6rem;
+    margin-bottom: 8px;
+}
+
+.love-p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #bbb;
+    margin-bottom: 20px;
+}
+
+.forever {
+    font-family: 'Reem Kufi', sans-serif;
+    color: var(--pink);
+    font-size: 1.3rem;
+    animation: float 3s infinite ease-in-out;
+}
+
+@keyframes float {
+    50% {transform: translateY(-10px);}
+}
+
+/* hearts */
+.heart {
+    position: fixed;
+    top: -10%;
+    color: var(--pink);
+    animation: fall linear forwards;
+    pointer-events: none;
+}
+
+@keyframes fall {
+    to {transform: translateY(110vh) rotate(360deg);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="bg-glow"></div>
+
+<div id="login-page">
+    <div class="login-card">
+        <h2>❤️ Hello Saloooma</h2>
+        <p>بحبك</p>
+        <input id="password-input" placeholder="اكتبي الباسورد">
+        <button id="login-btn">دخول للمفاجأة ✨</button>
+    </div>
+</div>
+
+<div id="main-content">
+    <div class="intro">إحنا مع بعض بقالنا :</div>
+
+    <div class="timer-grid">
+        <div class="time-unit"><span id="days">0</span><label>أيام</label></div>
+        <div class="time-unit"><span id="hours">0</span><label>ساعات</label></div>
+        <div class="time-unit"><span id="mins">0</span><label>دقائق</label></div>
+        <div class="time-unit"><span id="secs">0</span><label>ثواني</label></div>
+    </div>
+
+    <!-- <div class="love-title">بحبك أوي يا سلمى ❤️</div> -->
+    <p class="love-p">
+        إنتي أجمل حاجة حصلتلي بجد،  
+        ربنا يديمك ليا ينور عيني   
+        ومش عايزك تزعلي مني مهما حصل،  
+        وخليكي متأكدة إني مليش غيرك ومش عايز غيرك،  
+        بحبك أوووي يا عيوني ❤️💍
+        <br>
+        ❤️ 12/7/2025
+        <br>
+        عمري ما هنسا اليوم دا بجد ومش هنسا انو احلي يوم في حياتي❤️ ❤️ ❤️ ❤️ 
+        
+    </p>
+
+    <div class="forever">Together Forever ❤️</div>
+</div>
+
+<audio id="bg-music" loop>
+    <source src="muuu.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+document.getElementById("login-btn").onclick = function () {
+    if (document.getElementById("password-input").value === "12/7/2025") {
+        document.getElementById("login-page").style.display = "none";
+        document.getElementById("main-content").style.display = "block";
+        document.getElementById("bg-music").play().catch(()=>{});
+        startTimer();
+        startHearts();
+    } else {
+        alert("الباسورد غلط 😅");
+    }
+};
+
+function startTimer() {
+    var startDate = new Date("2025-07-12T00:00:00");
+    setInterval(function () {
+        var diff = new Date() - startDate;
+        document.getElementById("days").innerText = Math.floor(diff / 86400000);
+        document.getElementById("hours").innerText = Math.floor(diff / 3600000 % 24);
+        document.getElementById("mins").innerText = Math.floor(diff / 60000 % 60);
+        document.getElementById("secs").innerText = Math.floor(diff / 1000 % 60);
+    }, 1000);
+}
+
+function startHearts() {
+    setInterval(function () {
+        var h = document.createElement("div");
+        h.className = "heart";
+        h.innerText = "❤️";
+        h.style.left = Math.random() * 95 + "vw";
+        h.style.animationDuration = (Math.random() * 3 + 2) + "s";
+        document.body.appendChild(h);
+        setTimeout(()=>h.remove(), 5000);
+    }, 300);
+}
+</script>
+
+</body>
+</html>
